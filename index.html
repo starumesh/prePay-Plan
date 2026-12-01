@@ -67,8 +67,8 @@ const STORAGE_KEY='loan-prepayment-planner-v2';
 const AMOUNT_KEY='loan-prepayment-planner-lump-sum-v2';
 const MAX_LOANS=5;
 const sampleLoans=[
- {id:1,name:'Home loan',principal:4485903,months:141,rate:7.45},
- {id:2,name:'Renovation loan',principal:944049,months:56,rate:7.55}
+ {id:1,name:'Home loan',principal:2000000,months:141,rate:7.45},
+ {id:2,name:'Renovation loan',principal:1000000,months:56,rate:7.55}
 ];
 let loans=loadLoans();let mode='tenure';let selectedLoanId=null;let planGenerated=false;let nextId=Math.max(0,...loans.map(l=>Number(l.id)||0))+1;
 const $=id=>document.getElementById(id);
